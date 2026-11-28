@@ -13,7 +13,7 @@ These are my dotfiles for use on arch and ubuntu based linux distributions. My s
 - lf
 - brave
 - mako
-
+- yazi
 Feel free to use any of the configurations herein for inspiration.
 
 ## setup
