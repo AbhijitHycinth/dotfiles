@@ -16,6 +16,18 @@ These are my dotfiles for use on arch and ubuntu based linux distributions. My s
 - yazi
 Feel free to use any of the configurations herein for inspiration.
 
+## Setup vim plug
+Download plug.vim from ![https://www.vim.org/scripts/script.php?script_id=4828](here)
+Copy it to .config/nvim/autoload/plug.vim
+## After installing the above packages run the following command
+```bash 
+stow .config -t ~/.config
+```
+## For mac OS
+Stow zsh separately in the home directory
+```bash
+stow zsh -t ~/`
+```
 ## setup
 
 1. clone the repository
